@@ -122,10 +122,3 @@ cargo fmt --check
 cargo test
 cargo clippy --all-targets -- -D warnings
 ```
-
-## Parity Notes
-
-This crate targets behavior parity with the C++ project rather than
-bug-for-bug compatibility. One intentional fix is that `[Message]` in custom
-formats is protected from timestamp token replacement, so the `ss` token does
-not corrupt the word `Message`.
